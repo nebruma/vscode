@@ -1,0 +1,52 @@
+{
+  "name": "nebruma",
+  "displayName": "Nebruma",
+  "description": "A dark, vibrant space colour scheme for VS Code, Cursor, Windsurf and VSCodium.",
+  "version": "0.1.0",
+  "publisher": "nebruma",
+  "license": "MIT",
+  "type": "module",
+  "private": true,
+  "icon": "assets/icon.png",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "color-theme",
+    "dark",
+    "light",
+    "nebruma",
+    "space"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nebruma/vscode.git"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "id": "Nebruma Dark",
+        "label": "Nebruma Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/nebruma-dark-color-theme.json"
+      },
+      {
+        "id": "Nebruma Light",
+        "label": "Nebruma Light",
+        "uiTheme": "vs",
+        "path": "./themes/nebruma-light-color-theme.json"
+      }
+    ]
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test \"tests/**/*.test.mjs\""
+  },
+  "devDependencies": {
+    "@nebruma/palette": "file:../palette"
+  }
+}
