@@ -4,7 +4,7 @@
 
 # Nebruma for VS Code, Cursor, Windsurf & VSCodium
 
-A dark, vibrant space colour scheme for VS Code and its forks (Cursor, Windsurf, VSCodium), generated from [`@nebruma/palette`](../palette). Includes full workbench colours, TextMate syntax scopes, LSP semantic highlighting, bracket pair colourisation and all 16 terminal ANSI colours.
+A dark, vibrant space colour scheme for VS Code and its forks (Cursor, Windsurf, VSCodium), generated from [`@nebruma/palette`](https://github.com/nebruma/palette). Includes full workbench colours, TextMate syntax scopes, LSP semantic highlighting, bracket pair colourisation and all 16 terminal ANSI colours.
 
 | Flavour | Appearance | Theme file |
 | --- | --- | --- |
