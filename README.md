@@ -17,16 +17,18 @@ A dark, vibrant space colour scheme for VS Code and its forks (Cursor, Windsurf,
 
 Search for **Nebruma** in the Extensions view (`Ctrl+Shift+X` / `Cmd+Shift+X`) on the VS Code Marketplace or Open VSX, install it, and select **Nebruma Dark** or **Nebruma Light** via **Preferences: Color Theme** (`Cmd+K Cmd+T`).
 
-### From a local checkout
+### From a clone
 
-Symlink this folder into your editor's extensions directory and reload:
+Clone this repository, symlink it into your editor's extensions directory and reload:
 
 ```sh
+git clone https://github.com/nebruma/vscode ~/.local/share/nebruma/vscode
+
 # VS Code
-ln -s ~/git/nebruma/vscode ~/.vscode/extensions/nebruma.nebruma
+ln -s ~/.local/share/nebruma/vscode ~/.vscode/extensions/nebruma.nebruma
 
 # Cursor
-ln -s ~/git/nebruma/vscode ~/.cursor/extensions/nebruma.nebruma
+ln -s ~/.local/share/nebruma/vscode ~/.cursor/extensions/nebruma.nebruma
 ```
 
 ## Develop
