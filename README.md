@@ -13,12 +13,6 @@ A dark, vibrant space colour scheme for VS Code and its forks (Cursor, Windsurf,
 
 ## Install
 
-### From the marketplace
-
-Search for **Nebruma** in the Extensions view (`Ctrl+Shift+X` / `Cmd+Shift+X`) on the VS Code Marketplace or Open VSX, install it, and select **Nebruma Dark** or **Nebruma Light** via **Preferences: Color Theme** (`Cmd+K Cmd+T`).
-
-### From a clone
-
 Clone this repository, symlink it into your editor's extensions directory and reload:
 
 ```sh
@@ -30,6 +24,8 @@ ln -s ~/.local/share/nebruma/vscode ~/.vscode/extensions/nebruma.nebruma
 # Cursor
 ln -s ~/.local/share/nebruma/vscode ~/.cursor/extensions/nebruma.nebruma
 ```
+
+Select **Nebruma Dark** or **Nebruma Light** in **Preferences → Color Theme**.
 
 ## Develop
 
